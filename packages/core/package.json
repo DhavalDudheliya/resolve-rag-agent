@@ -12,6 +12,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.2.0",
     "@workspace/db": "workspace:*",
     "ai": "^7.0.28"
   },

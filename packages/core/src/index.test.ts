@@ -6,7 +6,6 @@ import {
   DEFAULT_TOP_K,
   EMBEDDING_DIMENSIONS,
   chunkText,
-  embed,
   retrieve,
 } from "./index.js";
 
@@ -23,16 +22,13 @@ describe("core public surface", () => {
     );
   });
 
-  it("exports engine functions that are not yet implemented", () => {
-    // Skeleton stubs throw until their day; asserts the surface is wired.
-    expect(() => chunkText("hi")).toThrow(/not implemented/i);
-    expect(() => embed(["hi"])).toThrow(/not implemented/i);
+  it("re-exports the implemented engine functions", () => {
+    expect(typeof chunkText).toBe("function");
+    expect(chunkText("hello")).toEqual([{ content: "hello", index: 0 }]);
   });
 });
 
 describe("engine behavior (implemented in later days)", () => {
-  it.todo("embed returns one 384-dim vector per input text (Day 2)");
-  it.todo("chunkText splits deterministically with overlap (Day 2)");
   it.todo("retrieve scopes results to the given tenantId (Day 4/5)");
   it.todo("answerQuery refuses when retrieval confidence is low (Day 4/7)");
   void retrieve;
