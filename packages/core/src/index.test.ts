@@ -29,7 +29,6 @@ describe("core public surface", () => {
 });
 
 describe("engine behavior (implemented in later days)", () => {
-  it.todo("retrieve scopes results to the given tenantId (Day 4/5)");
-  it.todo("answerQuery refuses when retrieval confidence is low (Day 4/7)");
+  it.todo("runAgent calls tools and refuses on low confidence (Day 7)");
   void retrieve;
 });

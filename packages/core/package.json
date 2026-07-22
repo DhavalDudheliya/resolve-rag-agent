@@ -18,7 +18,8 @@
   "dependencies": {
     "@huggingface/transformers": "^4.2.0",
     "@workspace/db": "workspace:*",
-    "ai": "^7.0.28"
+    "ai": "^7.0.28",
+    "drizzle-orm": "^0.45.2"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",

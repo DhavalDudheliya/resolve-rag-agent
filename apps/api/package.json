@@ -11,12 +11,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.21",
     "@nestjs/bullmq": "^11.0.4",
     "@nestjs/common": "^11.1.28",
     "@nestjs/core": "^11.1.28",
     "@nestjs/platform-express": "^11.1.28",
     "@workspace/core": "workspace:*",
     "@workspace/db": "workspace:*",
+    "ai": "^7.0.34",
     "bullmq": "^5.80.10",
     "drizzle-orm": "^0.45.2",
     "express": "^5.2.1",

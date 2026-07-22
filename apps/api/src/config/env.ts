@@ -12,8 +12,10 @@ const envSchema = z.object({
   // permissive here so non-http schemes (postgresql://, redis://) pass.
   DATABASE_URL: z.string().min(1, "DATABASE_URL is required"),
   REDIS_URL: z.string().min(1, "REDIS_URL is required"),
-  // Needed for generation (Day 4+); optional now so ingestion can run without it.
+  // Needed for generation (query/agent). Ingestion works without it.
   GOOGLE_GENERATIVE_AI_API_KEY: z.string().optional(),
+  // Gemini model id used via the Vercel AI SDK.
+  GEMINI_MODEL: z.string().default("gemini-2.5-flash"),
 });
 
 export type Env = z.infer<typeof envSchema>;
